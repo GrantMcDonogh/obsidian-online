@@ -15,7 +15,8 @@
       "Bash(npx convex codegen --help:*)",
       "Bash(npx convex codegen:*)",
       "Bash(timeout 10 npx vite:*)",
-      "Bash(git commit:*)"
+      "Bash(git commit:*)",
+      "Bash(gh repo create:*)"
     ]
   }
 }

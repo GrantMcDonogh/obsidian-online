@@ -117,6 +117,7 @@ export function FileExplorer() {
           }
           onDrop={(e) => {
             e.preventDefault();
+            e.stopPropagation();
             e.currentTarget.classList.remove("bg-obsidian-accent/20");
             handleDrop(folder._id);
           }}
